@@ -13,6 +13,16 @@
                     <key>url</key>
                     <string>https://github.com/bosskin-pro/alphainvest-ipa/releases/latest/download/MoveUp.1.2.ipa</string>
                 </dict>
+                <dict>
+                    <key>kind</key><string>display-image</string>
+                    <key>needs-shine</key><false/>
+                    <key>url</key><string>https://bosskin.ru/app-icons/alphainvest.png</string>
+                </dict>
+                <dict>
+                    <key>kind</key><string>full-size-image</string>
+                    <key>needs-shine</key><false/>
+                    <key>url</key><string>https://bosskin.ru/app-icons/alphainvest.png</string>
+                </dict>
             </array>
             <key>metadata</key>
             <dict>
